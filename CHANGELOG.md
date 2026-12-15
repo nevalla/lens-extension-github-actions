@@ -2,6 +2,10 @@
 
 What changed in each version of this extension, newest first.
 
+## 0.4.1
+
+- Loads in Lens builds that bundle zod 4: the extension declares the zod and `@k8slens/*` versions this Lens provides.
+
 ## 0.4.0
 
 - CronJobs count as running the version their image is of, as Deployments do: listed as scheduled, or suspended, whether or not a Job of theirs ran since. Hovering the status tells when a Job of it last succeeded.
